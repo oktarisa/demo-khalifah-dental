@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khalifah Dental — Klinik Gigi Keluarga di Yogyakarta (Godean &amp; Tamantirto)</title>
+<meta name="description" content="Klinik gigi terpercaya di Yogyakarta, cabang Godean &amp; Tamantirto. Dokter berpengalaman, alat modern, harga jujur. Booking konsultasi sekarang via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green-dark:#1A2E20;
+    --green-deep:#2F6B3F;
+    --green-fresh:#7AB854;
+    --green-pale:#EAF1E3;
+    --bg:#F4F7F0;
+    --surface:#FFFFFF;
+    --cream:#FBF9F2;
+    --ink:#21321F;
+    --ink-soft:#52614E;
+    --line:#DCE5D4;
+    --coral:#E0664A;
+    --radius:18px;
+    --maxw:1140px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;color:var(--green-dark);line-height:1.15;}
+  .eyebrow{
+    font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--green-deep);
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:14px 28px;border-radius:999px;
+    font-weight:600;font-size:15px;
+    border:none;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-primary{background:var(--green-deep);color:#fff;box-shadow:0 6px 16px rgba(47,107,63,.25);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(47,107,63,.32);}
+  .btn-ghost{background:transparent;color:var(--green-dark);border:1.5px solid var(--line);}
+  .btn-ghost:hover{border-color:var(--green-deep);}
+  .btn-light{background:#fff;color:var(--green-deep);}
+  .btn-light:hover{transform:translateY(-2px);}
+  section{padding:96px 0;position:relative;}
+  @media (max-width:720px){section{padding:64px 0;}}
+
+  /* ===== Smile underline signature ===== */
+  .smile-mark{position:relative;display:inline-block;}
+  .smile-mark svg{position:absolute;left:0;bottom:-6px;width:100%;height:14px;}
+
+  /* ===== Navbar ===== */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(244,247,240,.88);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 28px;max-width:var(--maxw);margin:0 auto;
+  }
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:var(--green-dark);}
+  .logo svg{width:34px;height:34px;flex-shrink:0;}
+  .nav-links{display:flex;gap:32px;font-size:15px;font-weight:500;color:var(--ink-soft);}
+  .nav-links a:hover{color:var(--green-deep);}
+  .nav-social{display:flex;align-items:center;gap:10px;}
+  .nav-social-icon{
+    width:34px;height:34px;border-radius:50%;background:var(--green-pale);
+    display:flex;align-items:center;justify-content:center;color:var(--green-dark);
+    transition:background .15s ease;
+  }
+  .nav-social-icon:hover{background:var(--green-fresh);}
+  .nav-cta{display:flex;align-items:center;gap:20px;}
+  .nav-toggle{display:none;}
+  @media (max-width:760px){
+    .nav-links{display:none;}
+  }
+  @media (max-width:480px){
+    .logo{font-size:16px;}
+    .nav-cta .btn{padding:10px 18px;font-size:13.5px;}
+    .nav-social-icon{width:30px;height:30px;}
+  }
+
+  /* ===== Hook bar ===== */
+  .hook-bar{
+    background:var(--green-dark);color:#EFF5EA;
+    text-align:center;font-size:14px;font-weight:500;
+    padding:10px 16px;
+  }
+  .hook-bar strong{color:var(--green-fresh);font-weight:700;}
+
+  /* ===== Hero ===== */
+  .hero{padding-top:72px;padding-bottom:80px;}
+  .hero-grid{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;
+  }
+  @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px;}}
+  .hero h1{font-size:clamp(30px,4.6vw,54px);margin:18px 0 22px;letter-spacing:-.01em;}
+  .hero p.lead{font-size:18px;color:var(--ink-soft);max-width:480px;margin-bottom:32px;}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:28px;}
+  .hero-trust{display:flex;gap:22px;flex-wrap:wrap;font-size:13.5px;color:var(--ink-soft);}
+  .hero-trust span{display:flex;align-items:center;gap:7px;}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--green-fresh);flex-shrink:0;}
+  @media (max-width:900px){
+    .hero{padding-top:48px;padding-bottom:56px;}
+    .hero-art{max-width:420px;margin:0 auto;}
+  }
+
+  .hero-art{position:relative;}
+  .hero-art .frame{
+    border-radius:28px;overflow:hidden;aspect-ratio:4/4.6;
+    background:linear-gradient(160deg,var(--green-pale),var(--cream));
+    position:relative;
+  }
+  .hero-art img{width:100%;height:100%;object-fit:cover;}
+  .floating-card{
+    position:absolute;left:-26px;bottom:28px;
+    background:#fff;border-radius:16px;padding:16px 18px;
+    box-shadow:0 14px 32px rgba(26,46,32,.16);
+    display:flex;align-items:center;gap:12px;max-width:230px;
+  }
+  @media (max-width:520px){.floating-card{left:8px;bottom:-18px;}}
+  .floating-card .ic{
+    width:38px;height:38px;border-radius:10px;background:var(--green-pale);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .floating-card .num{font-family:'Fraunces',serif;font-weight:600;font-size:20px;color:var(--green-dark);}
+  .floating-card .lbl{font-size:12px;color:var(--ink-soft);}
+
+  /* ===== Problem ===== */
+  .problem{background:var(--green-dark);color:#EAF1E3;}
+  .problem .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;}
+  @media (max-width:860px){.problem .wrap{grid-template-columns:1fr;}}
+  .problem .eyebrow{color:var(--green-fresh);}
+  .problem h2{color:#fff;font-size:clamp(28px,3.6vw,40px);margin-top:14px;}
+  .problem-list{display:flex;flex-direction:column;gap:18px;}
+  .problem-item{
+    display:flex;gap:16px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .problem-item:last-child{border-bottom:none;}
+  .problem-item .mark{font-family:'Fraunces',serif;font-style:italic;font-size:22px;color:var(--green-fresh);flex-shrink:0;}
+  .problem-item p{font-size:16px;color:#D9E5D2;}
+  .problem-item strong{color:#fff;display:block;margin-bottom:4px;font-weight:600;}
+  .problem-img{
+    margin-top:28px;border-radius:20px;overflow:hidden;aspect-ratio:16/10;
+    display:none;
+  }
+  .problem-img img{width:100%;height:100%;object-fit:cover;}
+  @media (min-width:861px){.problem-img{display:block;max-width:380px;}}
+
+  /* ===== Solusi ===== */
+  .solusi-top{text-align:center;max-width:680px;margin:0 auto 56px;}
+  .solusi-top h2{font-size:clamp(28px,3.6vw,40px);margin-top:14px;}
+  .solusi-top p{color:var(--ink-soft);font-size:17px;margin-top:14px;}
+
+  .solusi-media{
+    border-radius:24px;overflow:hidden;margin-bottom:48px;aspect-ratio:16/6;
+  }
+  .solusi-media img{width:100%;height:100%;object-fit:cover;}
+  @media (max-width:720px){.solusi-media{aspect-ratio:4/3;}}
+
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:64px;}
+  @media (max-width:900px){.pillars{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.pillars{grid-template-columns:1fr;}}
+  .pillar{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:32px 26px;
+  }
+  .pillar .ic{
+    width:48px;height:48px;border-radius:12px;background:var(--green-pale);
+    display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  }
+  .pillar h3{font-size:19px;margin-bottom:8px;}
+  .pillar p{color:var(--ink-soft);font-size:15px;}
+
+  .services{
+    background:var(--cream);border-radius:24px;padding:48px 40px;
+  }
+  @media (max-width:600px){.services{padding:36px 22px;}}
+  .services-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:30px;flex-wrap:wrap;gap:12px;}
+  .services-head h3{font-size:22px;}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  @media (max-width:780px){.services-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:520px){.services-grid{grid-template-columns:1fr;}}
+  .service-pill{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px;font-size:15px;font-weight:500;
+    display:flex;align-items:center;gap:10px;
+  }
+  .service-pill svg{flex-shrink:0;color:var(--green-deep);}
+
+  /* ===== Gallery ===== */
+  .gallery-head{text-align:center;max-width:600px;margin:0 auto 44px;}
+  .gallery-head h2{font-size:clamp(26px,3.4vw,36px);margin-top:14px;}
+  .gallery-grid{
+    display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:200px 200px;
+    gap:16px;
+  }
+  .gallery-item{border-radius:18px;overflow:hidden;background:var(--green-pale);}
+  .gallery-item img{width:100%;height:100%;object-fit:cover;}
+  .gallery-item.tall{grid-row:span 2;}
+  .gallery-item.wide{grid-column:span 2;}
+  @media (max-width:780px){
+    .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:160px 160px 160px;}
+    .gallery-item.tall{grid-row:span 1;}
+    .gallery-item.wide{grid-column:span 2;}
+  }
+  @media (max-width:480px){
+    .gallery-grid{grid-template-columns:1fr;grid-template-rows:none;}
+    .gallery-item, .gallery-item.tall, .gallery-item.wide{grid-column:auto;grid-row:auto;height:220px;}
+  }
+
+  /* ===== Doctors ===== */
+  .doctors-head{text-align:center;max-width:640px;margin:0 auto 50px;}
+  .doctors-head h2{font-size:clamp(28px,3.6vw,38px);margin-top:14px;}
+  .doctors-head p{color:var(--ink-soft);font-size:16px;margin-top:14px;}
+  .doctors-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  @media (max-width:900px){.doctors-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:480px){.doctors-grid{grid-template-columns:1fr;max-width:320px;margin:0 auto;}}
+  .doctor-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:block;width:100%;text-align:left;padding:0;cursor:pointer;
+    font-family:'Inter',sans-serif;transition:border-color .15s ease, transform .15s ease;
+  }
+  .doctor-card:hover{border-color:var(--green-deep);transform:translateY(-2px);}
+  .doctor-photo{aspect-ratio:3/3.4;background:var(--green-pale);overflow:hidden;}
+  .doctor-photo img{width:100%;height:100%;object-fit:cover;}
+  .doctor-info{padding:18px 18px 22px;}
+  .doctor-info h3{font-size:16.5px;margin-bottom:4px;}
+  .doctor-info .role{font-size:13.5px;color:var(--green-deep);font-weight:600;margin-bottom:6px;}
+  .doctor-info .branch{font-size:13px;color:var(--ink-soft);margin-bottom:12px;}
+  .see-schedule{
+    font-size:13px;font-weight:600;color:var(--green-dark);
+    display:flex;align-items:center;gap:5px;
+  }
+  .doctors-foot{text-align:center;margin-top:36px;}
+
+  /* ===== Doctor schedule modal ===== */
+  .modal-overlay{
+    display:none;position:fixed;inset:0;z-index:80;
+    background:rgba(26,46,32,.55);
+    align-items:center;justify-content:center;padding:20px;
+  }
+  .modal-overlay.open{display:flex;}
+  .modal-box{
+    background:#fff;border-radius:20px;max-width:380px;width:100%;
+    padding:28px 26px;max-height:85vh;overflow-y:auto;
+  }
+  .modal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:18px;}
+  .modal-head h3{font-size:19px;margin-bottom:4px;}
+  .modal-head p{font-size:13.5px;color:var(--green-deep);font-weight:600;}
+  .modal-close{background:var(--green-pale);border:none;width:30px;height:30px;border-radius:50%;cursor:pointer;color:var(--green-dark);font-size:13px;flex-shrink:0;}
+  .modal-schedule{display:flex;flex-direction:column;gap:10px;margin-bottom:22px;}
+  .modal-schedule-row{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:11px 14px;background:var(--bg);border-radius:12px;font-size:14px;
+  }
+  .modal-schedule-row .day{font-weight:600;color:var(--green-dark);}
+  .modal-schedule-row .time{color:var(--ink-soft);}
+  .modal-box .btn{width:100%;justify-content:center;}
+
+  /* ===== Testimoni ===== */
+  .testi-head{text-align:center;max-width:600px;margin:0 auto 50px;}
+  .testi-head h2{font-size:clamp(28px,3.6vw,38px);margin-top:14px;}
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  @media (max-width:900px){.testi-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:600px){.testi-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto;}}
+  .testi-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 26px;display:flex;flex-direction:column;gap:16px;
+  }
+  .stars{color:var(--green-fresh);font-size:14px;letter-spacing:2px;}
+  .testi-card p{font-size:15px;color:var(--ink);flex-grow:1;}
+  .testi-person{display:flex;align-items:center;gap:12px;}
+  .avatar{width:42px;height:42px;border-radius:50%;object-fit:cover;background:var(--green-pale);}
+  .testi-person .name{font-weight:600;font-size:14.5px;color:var(--green-dark);}
+  .testi-person .role{font-size:13px;color:var(--ink-soft);}
+
+  /* ===== Cabang ===== */
+  .branch-head{text-align:center;max-width:600px;margin:0 auto 44px;}
+  .branch-head h2{font-size:clamp(26px,3.4vw,36px);margin-top:14px;}
+  .branch-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+  @media (max-width:780px){.branch-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto;}}
+  .branch-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:32px 28px;
+  }
+  .branch-tag{
+    display:inline-flex;font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--green-deep);background:var(--green-pale);padding:5px 12px;border-radius:999px;margin-bottom:14px;
+  }
+  .branch-card h3{font-size:20px;margin-bottom:10px;}
+  .branch-addr{font-size:14.5px;color:var(--ink-soft);margin-bottom:18px;min-height:62px;}
+  .branch-meta{display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--ink);margin-bottom:22px;}
+
+  /* ===== Penawaran ===== */
+  .offer{
+    background:linear-gradient(135deg,var(--green-deep),var(--green-dark));
+    color:#fff;border-radius:32px;padding:64px 56px;position:relative;overflow:hidden;
+  }
+  @media (max-width:720px){.offer{padding:44px 26px;border-radius:24px;}}
+  .offer::after{
+    content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;
+    border-radius:50%;background:rgba(255,255,255,.06);
+  }
+  .offer-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;position:relative;z-index:1;}
+  @media (max-width:780px){.offer-grid{grid-template-columns:1fr;}}
+  .offer .eyebrow{color:var(--green-fresh);}
+  .offer h2{color:#fff;font-size:clamp(26px,3.6vw,38px);margin:14px 0 16px;}
+  .offer p.desc{color:#D9E5D2;font-size:16px;max-width:440px;margin-bottom:28px;}
+  .offer-badge{
+    display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 16px;
+    font-size:13px;font-weight:600;margin-bottom:20px;
+  }
+  .offer-card{
+    background:#fff;border-radius:20px;padding:30px 28px;color:var(--ink);
+  }
+  .offer-card .price-row{display:flex;align-items:baseline;gap:8px;margin-bottom:6px;}
+  .offer-card .price{font-family:'Fraunces',serif;font-size:30px;font-weight:600;color:var(--green-dark);}
+  .offer-card .was{font-size:14px;color:#9AA694;text-decoration:line-through;}
+  .offer-card .note{font-size:13.5px;color:var(--ink-soft);margin-bottom:22px;}
+  .offer-card .btn{width:100%;justify-content:center;}
+  .offer-info{display:flex;flex-direction:column;gap:10px;margin-top:22px;font-size:13.5px;color:#C9D9C2;}
+  .offer-info span{display:flex;gap:8px;align-items:flex-start;}
+
+  /* ===== Footer ===== */
+  footer{background:var(--green-dark);color:#C9D9C2;padding:64px 0 28px;}
+  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;margin-bottom:48px;}
+  @media (max-width:720px){.footer-grid{grid-template-columns:1fr;gap:32px;}}
+  .footer-logo{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:#fff;margin-bottom:14px;}
+  .footer-logo svg{width:32px;height:32px;}
+  footer p.tag{font-size:14.5px;max-width:280px;margin-bottom:18px;}
+  .social-row{display:flex;gap:10px;}
+  .social-icon{
+    width:36px;height:36px;border-radius:50%;
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);
+    display:flex;align-items:center;justify-content:center;
+    color:#EAF1E3;transition:background .15s ease, color .15s ease;
+  }
+  .social-icon:hover{background:var(--green-fresh);color:var(--green-dark);}
+  footer h4{color:#fff;font-size:14px;font-weight:600;margin-bottom:16px;letter-spacing:.03em;text-transform:uppercase;}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:11px;font-size:14.5px;}
+  footer ul a:hover{color:#fff;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);padding-top:24px;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:13px;color:#9AAE92;
+  }
+
+  /* ===== Sticky mobile CTA ===== */
+  .sticky-cta{
+    display:none;position:fixed;bottom:0;left:0;right:0;z-index:60;
+    background:#fff;border-top:1px solid var(--line);padding:12px 16px;
+    box-shadow:0 -8px 24px rgba(0,0,0,.08);
+  }
+  .sticky-cta .btn{width:100%;justify-content:center;}
+  @media (max-width:720px){
+    .sticky-cta{display:block;}
+    body{padding-bottom:72px;}
+  }
+
+  /* ===== Floating WhatsApp ===== */
+  .wa-float{position:fixed;right:20px;bottom:88px;z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:12px;}
+  @media (min-width:721px){.wa-float{bottom:28px;}}
+  .wa-btn{
+    width:58px;height:58px;border-radius:50%;background:var(--green-deep);border:none;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 8px 22px rgba(47,107,63,.4);
+    transition:transform .15s ease;
+  }
+  .wa-btn:hover{transform:scale(1.06);}
+  .wa-popup{
+    width:248px;background:#fff;border-radius:16px;
+    box-shadow:0 16px 40px rgba(26,46,32,.22);
+    overflow:hidden;
+    opacity:0;transform:translateY(8px) scale(.97);pointer-events:none;
+    transition:opacity .18s ease, transform .18s ease;
+  }
+  .wa-popup.open{opacity:1;transform:translateY(0) scale(1);pointer-events:auto;}
+  .wa-popup-head{
+    background:var(--green-dark);color:#fff;font-size:14px;font-weight:600;
+    padding:14px 16px;display:flex;align-items:center;justify-content:space-between;
+  }
+  .wa-close{background:none;border:none;color:#fff;opacity:.7;cursor:pointer;font-size:14px;padding:0;line-height:1;}
+  .wa-close:hover{opacity:1;}
+  .wa-popup-item{
+    display:flex;flex-direction:column;gap:2px;padding:13px 16px;
+    border-bottom:1px solid var(--line);
+  }
+  .wa-popup-item:last-child{border-bottom:none;}
+  .wa-popup-item:hover{background:var(--green-pale);}
+  .wa-popup-branch{font-size:14px;font-weight:600;color:var(--green-dark);}
+  .wa-popup-num{font-size:13px;color:var(--ink-soft);}
+
+  @media (prefers-reduced-motion: reduce){*{transition:none!important;}}
+</style>
+</head>
+<body>
+
+<div class="hook-bar">
+  <span>🌿 Promo bulan ini — Konsultasi &amp; pemeriksaan gigi <strong>gratis</strong> untuk pasien baru</span>
+</div>
+
+<header>
+  <nav>
+    <div class="logo">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" fill="#2F6B3F"/>
+        <path d="M13 17.5C13 14 15.8 12 19 12.6C19.6 12.7 20.4 12.7 21 12.6C24.2 12 27 14 27 17.5C27 21.5 25.3 27 23.2 27C21.6 27 21.4 23.8 20 23.8C18.6 23.8 18.4 27 16.8 27C14.7 27 13 21.5 13 17.5Z" fill="#EAF1E3"/>
+      </svg>
+      Khalifah Dental
+    </div>
+    <div class="nav-links">
+      <a href="#solusi">Layanan</a>
+      <a href="#dokter">Dokter</a>
+      <a href="#cabang">Cabang</a>
+      <a href="#testimoni">Testimoni</a>
+    </div>
+    <div class="nav-social">
+      <a class="nav-social-icon" href="https://www.instagram.com/khalifa_dental/" target="_blank" rel="noopener" aria-label="Instagram Khalifah Dental">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a class="nav-social-icon" href="https://www.tiktok.com/@khalifadental" target="_blank" rel="noopener" aria-label="TikTok Khalifah Dental">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 2c.3 2 1.6 3.6 3.6 4v2.6c-1.4 0-2.7-.4-3.6-1.1v6.9c0 3.1-2.5 5.6-5.6 5.6S5.3 17.5 5.3 14.4 7.8 8.8 10.9 8.8c.3 0 .6 0 .9.1v2.7c-.3-.1-.6-.1-.9-.1-1.6 0-2.9 1.3-2.9 2.9s1.3 2.9 2.9 2.9 2.9-1.3 2.9-2.9V2h2.7z"/></svg>
+      </a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Klinik gigi keluarga · 2 cabang di Yogyakarta</span>
+      <h1>Senyum sehat, tanpa <span class="smile-mark">drama
+        <svg viewBox="0 0 200 14" preserveAspectRatio="none"><path d="M2 8C40 -2 80 14 110 6C140 -2 170 10 198 4" stroke="#7AB854" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      </span> di kursi periksa.</h1>
+      <p class="lead">Khalifah Dental menemani perawatan gigi keluarga Anda dengan dokter yang sabar, alat modern, dan harga yang disebut jelas di awal — bukan kejutan di akhir.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/6288126629017" target="_blank" rel="noopener">Konsultasi gratis via WhatsApp</a>
+        <a class="btn btn-ghost" href="#solusi">Lihat layanan</a>
+      </div>
+      <div class="hero-trust">
+        <span><span class="dot"></span>Dokter berpengalaman</span>
+        <span><span class="dot"></span>Alat &amp; sterilisasi modern</span>
+        <span><span class="dot"></span>Harga jujur sejak awal</span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="frame">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=900&auto=format&fit=crop" alt="Dokter gigi memeriksa pasien dengan ramah di Khalifah Dental">
+      </div>
+      <div class="floating-card">
+        <div class="ic">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2F6B3F" stroke-width="2"><path d="M12 21s-7-4.5-9-9.5C1.4 7.5 4 4 7.5 4c2 0 3.5 1.5 4.5 3 1-1.5 2.5-3 4.5-3 3.5 0 6.1 3.5 4.5 7.5C19 16.5 12 21 12 21z"/></svg>
+        </div>
+        <div>
+          <div class="num">1.200+</div>
+          <div class="lbl">pasien tersenyum lega</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="problem">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Pernah merasa begini?</span>
+      <h2>Bukan giginya yang bikin takut. Tapi tidak tahu apa yang akan terjadi di kursi itu.</h2>
+      <div class="problem-img">
+        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=700&auto=format&fit=crop" alt="Pasien duduk tenang sebelum pemeriksaan gigi">
+      </div>
+    </div>
+    <div class="problem-list">
+      <div class="problem-item">
+        <span class="mark">“</span>
+        <p><strong>Trauma sejak kecil ke dokter gigi</strong>Bayangan jarum suntik dan bor gigi membuat jadwal kontrol selalu ditunda bertahun-tahun.</p>
+      </div>
+      <div class="problem-item">
+        <span class="mark">“</span>
+        <p><strong>Takut biaya membengkak di tengah jalan</strong>Datang untuk tambal, pulang dengan tagihan yang tidak pernah dijelaskan sebelumnya.</p>
+      </div>
+      <div class="problem-item">
+        <span class="mark">“</span>
+        <p><strong>Bingung pilih klinik untuk anak-anak</strong>Ingin tempat yang sabar menghadapi anak rewel, bukan klinik yang terburu-buru.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="solusi">
+  <div class="wrap">
+    <div class="solusi-top">
+      <span class="eyebrow">Solusinya</span>
+      <h2>Khalifah Dental dirancang untuk meredakan, bukan menambah, kekhawatiran Anda.</h2>
+      <p>Tiga hal yang kami pegang di setiap kunjungan — supaya periksa gigi tidak lagi jadi sesuatu yang ditunda-tunda.</p>
+    </div>
+
+    <div class="solusi-media">
+      <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=1200&auto=format&fit=crop" alt="Ruang perawatan Khalifah Dental yang bersih dan modern">
+    </div>
+
+    <div class="pillars">
+      <div class="pillar">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2F6B3F" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg></div>
+        <h3>Dokter berpengalaman &amp; sabar</h3>
+        <p>Terlatih menangani pasien cemas dan anak-anak, dengan komunikasi yang jelas di setiap langkah tindakan.</p>
+      </div>
+      <div class="pillar">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2F6B3F" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg></div>
+        <h3>Teknologi &amp; sterilisasi modern</h3>
+        <p>Alat diagnosa terkini dan protokol sterilisasi ketat, sehingga setiap tindakan lebih cepat dan minim rasa sakit.</p>
+      </div>
+      <div class="pillar">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2F6B3F" stroke-width="2"><path d="M12 2v20M17 6.5c0-1.7-2.2-3-5-3s-5 1.3-5 3 2.2 2.5 5 3 5 1.3 5 3-2.2 3-5 3-5-1.3-5-3"/></svg></div>
+        <h3>Harga jujur sejak konsultasi</h3>
+        <p>Estimasi biaya disampaikan sebelum tindakan dimulai — tidak ada biaya tersembunyi di akhir kunjungan.</p>
+      </div>
+    </div>
+
+    <div class="services">
+      <div class="services-head">
+        <h3>Layanan yang kami tangani</h3>
+        <a class="btn btn-ghost" href="https://wa.me/6288126629017" target="_blank" rel="noopener">Tanya layanan lain</a>
+      </div>
+      <div class="services-grid">
+        <div class="service-pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Scaling &amp; pembersihan karang gigi</div>
+        <div class="service-pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Tambal gigi</div>
+        <div class="service-pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Behel / ortodonti</div>
+        <div class="service-pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Pemutihan gigi</div>
+        <div class="service-pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Cabut gigi</div>
+        <div class="service-pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l5 5L20 7"/></svg>Perawatan gigi anak</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="wrap">
+    <div class="gallery-head">
+      <span class="eyebrow">Lihat sendiri</span>
+      <h2>Suasana klinik yang dirancang untuk membuat Anda tenang.</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=900&auto=format&fit=crop" alt="Ruang perawatan Khalifah Dental yang bersih dan modern">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=700&auto=format&fit=crop" alt="Dokter Khalifah Dental memeriksa pasien dengan ramah">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?q=80&w=700&auto=format&fit=crop" alt="Pasien merasa nyaman selama pemeriksaan gigi">
+      </div>
+      <div class="gallery-item wide">
+        <img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?q=80&w=1100&auto=format&fit=crop" alt="Peralatan dan unit perawatan gigi modern di Khalifah Dental">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="dokter">
+  <div class="wrap">
+    <div class="doctors-head">
+      <span class="eyebrow">Tim kami</span>
+      <h2>Dokter yang selalu bisa Anda andalkan.</h2>
+      <p>Konsultasikan kesehatan gigi Anda dengan dokter gigi umum berpengalaman, lulusan universitas terbaik di Indonesia. Klik kartu dokter untuk melihat jadwal praktiknya.</p>
+    </div>
+    <div class="doctors-grid">
+      <button class="doctor-card" onclick="openSchedule('sarah')">
+        <div class="doctor-photo"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=500&auto=format&fit=crop" alt="drg. Sarah Mitchell"></div>
+        <div class="doctor-info">
+          <h3>drg. Sarah Mitchell</h3>
+          <div class="role">Dokter Gigi Umum</div>
+          <div class="branch">Cabang Godean</div>
+          <div class="see-schedule">Lihat jadwal praktik <span aria-hidden="true">→</span></div>
+        </div>
+      </button>
+      <button class="doctor-card" onclick="openSchedule('james')">
+        <div class="doctor-photo"><img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?q=80&w=500&auto=format&fit=crop" alt="drg. James Carter"></div>
+        <div class="doctor-info">
+          <h3>drg. James Carter</h3>
+          <div class="role">Dokter Gigi Umum</div>
+          <div class="branch">Cabang Tamantirto</div>
+          <div class="see-schedule">Lihat jadwal praktik <span aria-hidden="true">→</span></div>
+        </div>
+      </button>
+      <button class="doctor-card" onclick="openSchedule('olivia')">
+        <div class="doctor-photo"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=500&auto=format&fit=crop" alt="drg. Olivia Bennett, Sp.KGA"></div>
+        <div class="doctor-info">
+          <h3>drg. Olivia Bennett, Sp.KGA</h3>
+          <div class="role">Spesialis Gigi Anak</div>
+          <div class="branch">Cabang Godean</div>
+          <div class="see-schedule">Lihat jadwal praktik <span aria-hidden="true">→</span></div>
+        </div>
+      </button>
+      <button class="doctor-card" onclick="openSchedule('daniel')">
+        <div class="doctor-photo"><img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?q=80&w=500&auto=format&fit=crop" alt="drg. Daniel Whitfield, Sp.Ort"></div>
+        <div class="doctor-info">
+          <h3>drg. Daniel Whitfield, Sp.Ort</h3>
+          <div class="role">Spesialis Ortodonti</div>
+          <div class="branch">Cabang Tamantirto</div>
+          <div class="see-schedule">Lihat jadwal praktik <span aria-hidden="true">→</span></div>
+        </div>
+      </button>
+    </div>
+    <div class="doctors-foot">
+      <a class="btn btn-ghost" href="https://wa.me/6288126629017" target="_blank" rel="noopener">Konsultasi dengan dokter kami</a>
+    </div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="scheduleModal" onclick="if(event.target===this) closeSchedule()">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div>
+        <h3 id="modalDoctorName">—</h3>
+        <p id="modalDoctorRole">—</p>
+      </div>
+      <button class="modal-close" onclick="closeSchedule()" aria-label="Tutup">✕</button>
+    </div>
+    <div class="modal-schedule" id="modalScheduleList"></div>
+    <a class="btn btn-primary" id="modalCta" href="https://wa.me/6288126629017" target="_blank" rel="noopener">Booking jadwal ini</a>
+  </div>
+</div>
+
+<section id="testimoni">
+  <div class="wrap">
+    <div class="testi-head">
+      <span class="eyebrow">Kata mereka yang sudah datang</span>
+      <h2>Bukan kami yang bilang bagus. Pasien kami yang bicara.</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>Awalnya parno banget mau scaling, tapi dokternya jelasin pelan-pelan dulu sebelum mulai. Sekarang jadi rutin kontrol 6 bulanan.</p>
+        <div class="testi-person">
+          <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop" alt="Foto Rina">
+          <div><div class="name">Rina S.</div><div class="role">Pasien sejak 2024</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>Bawa anak umur 6 tahun buat cabut gigi susu, suster dan dokternya super sabar. Anak saya malah minta balik lagi katanya.</p>
+        <div class="testi-person">
+          <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop" alt="Foto Bapak Yusuf">
+          <div><div class="name">Yusuf A.</div><div class="role">Orang tua pasien</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>Biaya tambal disebutkan jelas dari awal, gak ada tambahan dadakan. Lokasinya juga gampang dijangkau dari Godean.</p>
+        <div class="testi-person">
+          <img class="avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop" alt="Foto Dewi">
+          <div><div class="name">Dewi P.</div><div class="role">Pasien sejak 2023</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cabang">
+  <div class="wrap">
+    <div class="branch-head">
+      <span class="eyebrow">Lokasi kami</span>
+      <h2>Pilih cabang Khalifah Dental terdekat dengan Anda.</h2>
+    </div>
+    <div class="branch-grid">
+      <div class="branch-card">
+        <div class="branch-tag">Cabang Godean</div>
+        <h3>Khalifah Dental Godean</h3>
+        <p class="branch-addr">Jl. Kramat, Kramat, Sidoarum, Kec. Godean, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55264</p>
+        <div class="branch-meta">
+          <span>🕒 Senin–Sabtu, 09.00–21.00 WIB</span>
+          <span>📞 0881-2662-917</span>
+        </div>
+        <a class="btn btn-primary" href="https://wa.me/6288126629017" target="_blank" rel="noopener">Booking cabang ini</a>
+      </div>
+      <div class="branch-card">
+        <div class="branch-tag">Cabang Tamantirto</div>
+        <h3>Khalifah Dental Tamantirto</h3>
+        <p class="branch-addr">Jl. Patriot Bangsa, RT 03, Ngebel, Tamantirto, Kec. Kasihan, Kabupaten Bantul, Daerah Istimewa Yogyakarta 55184</p>
+        <div class="branch-meta">
+          <span>🕒 Senin–Sabtu, 09.00–21.00 WIB</span>
+          <span>📞 0895-1940-5697</span>
+        </div>
+        <a class="btn btn-primary" href="https://wa.me/6289519405697" target="_blank" rel="noopener">Booking cabang ini</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="penawaran">
+  <div class="wrap">
+    <div class="offer">
+      <div class="offer-grid">
+        <div>
+          <span class="eyebrow">Penawaran bulan ini</span>
+          <h2>Mulai kunjungan pertama Anda tanpa beban biaya konsultasi.</h2>
+          <p class="desc">Konsultasi dan pemeriksaan awal gratis untuk pasien baru. Tim kami akan menjelaskan kondisi gigi Anda dan estimasi biaya sebelum tindakan apa pun dimulai.</p>
+          <div class="offer-info">
+            <span>🕒 Jam praktik: Senin–Sabtu, 09.00–21.00 WIB</span>
+            <span>📍 Tersedia di 2 cabang: Godean &amp; Tamantirto, Yogyakarta</span>
+            <span>⚡ Slot konsultasi gratis terbatas setiap harinya</span>
+          </div>
+        </div>
+        <div class="offer-card">
+          <span class="offer-badge">🌿 Promo pasien baru</span>
+          <div class="price-row">
+            <span class="price">Gratis</span>
+            <span class="was">konsultasi normal Rp50.000</span>
+          </div>
+          <p class="note">Termasuk pemeriksaan awal &amp; konsultasi rencana perawatan dengan dokter.</p>
+          <a class="btn btn-primary" href="https://wa.me/6288126629017" target="_blank" rel="noopener">Booking sekarang via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="20" fill="#7AB854"/>
+            <path d="M13 17.5C13 14 15.8 12 19 12.6C19.6 12.7 20.4 12.7 21 12.6C24.2 12 27 14 27 17.5C27 21.5 25.3 27 23.2 27C21.6 27 21.4 23.8 20 23.8C18.6 23.8 18.4 27 16.8 27C14.7 27 13 21.5 13 17.5Z" fill="#1A2E20"/>
+          </svg>
+          Khalifah Dental
+        </div>
+        <p class="tag">Klinik gigi keluarga dengan 2 cabang di Yogyakarta — Godean &amp; Tamantirto. Menemani senyum sehat Anda dan keluarga sejak konsultasi pertama.</p>
+        <div class="social-row">
+          <a class="social-icon" href="https://www.instagram.com/khalifa_dental/" target="_blank" rel="noopener" aria-label="Instagram Khalifah Dental">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="social-icon" href="https://www.tiktok.com/@khalifadental" target="_blank" rel="noopener" aria-label="TikTok Khalifah Dental">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 2c.3 2 1.6 3.6 3.6 4v2.6c-1.4 0-2.7-.4-3.6-1.1v6.9c0 3.1-2.5 5.6-5.6 5.6S5.3 17.5 5.3 14.4 7.8 8.8 10.9 8.8c.3 0 .6 0 .9.1v2.7c-.3-.1-.6-.1-.9-.1-1.6 0-2.9 1.3-2.9 2.9s1.3 2.9 2.9 2.9 2.9-1.3 2.9-2.9V2h2.7z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Halaman</h4>
+        <ul>
+          <li><a href="#solusi">Layanan</a></li>
+          <li><a href="#dokter">Tim dokter</a></li>
+          <li><a href="#cabang">Cabang &amp; lokasi</a></li>
+          <li><a href="#testimoni">Testimoni</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <ul>
+          <li>Godean: <a href="https://wa.me/6288126629017" target="_blank" rel="noopener">0881-2662-917</a></li>
+          <li>Tamantirto: <a href="https://wa.me/6289519405697" target="_blank" rel="noopener">0895-1940-5697</a></li>
+          <li>Godean: Jl. Kramat, Sidoarum, Sleman, DIY 55264</li>
+          <li>Tamantirto: Jl. Patriot Bangsa, Tamantirto, Bantul, DIY 55184</li>
+          <li>Senin–Sabtu, 09.00–21.00 WIB</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Khalifah Dental. Semua hak dilindungi.</span>
+      <span>Dibuat dengan ❤ untuk senyum lebih sehat.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="btn btn-primary" href="https://wa.me/6288126629017" target="_blank" rel="noopener">Booking sekarang via WhatsApp</a>
+</div>
+
+<div class="wa-float">
+  <div class="wa-popup" id="waPopup">
+    <div class="wa-popup-head">
+      <span>Chat dengan kami</span>
+      <button class="wa-close" onclick="document.getElementById('waPopup').classList.remove('open')" aria-label="Tutup">✕</button>
+    </div>
+    <a class="wa-popup-item" href="https://wa.me/6288126629017" target="_blank" rel="noopener">
+      <span class="wa-popup-branch">Cabang Godean</span>
+      <span class="wa-popup-num">0881-2662-917</span>
+    </a>
+    <a class="wa-popup-item" href="https://wa.me/6289519405697" target="_blank" rel="noopener">
+      <span class="wa-popup-branch">Cabang Tamantirto</span>
+      <span class="wa-popup-num">0895-1940-5697</span>
+    </a>
+  </div>
+  <button class="wa-btn" onclick="document.getElementById('waPopup').classList.toggle('open')" aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.5 3.62 1.46 5.16L2 22l5.07-1.55a9.83 9.83 0 0 0 4.97 1.34h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.78 14.02c-.25.7-1.45 1.36-1.99 1.43-.51.07-1.1.1-1.77-.12a14.7 14.7 0 0 1-1.65-.6c-2.9-1.25-4.8-4.17-4.94-4.36-.15-.19-1.18-1.57-1.18-3 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .42-.02.65.5.26.6.87 2.1.94 2.25.08.15.13.32.02.52-.1.2-.16.32-.31.5-.16.18-.32.4-.46.54-.15.15-.31.31-.13.62.18.32.83 1.37 1.78 2.21 1.22 1.09 2.25 1.43 2.59 1.59.34.16.54.13.74-.08.2-.21.83-.97 1.05-1.3.22-.33.43-.27.73-.16.3.11 1.9.9 2.22 1.06.32.16.54.24.62.38.08.14.08.79-.17 1.49z"/></svg>
+  </button>
+</div>
+
+<script>
+  const doctorSchedules = {
+    sarah: {
+      name: 'drg. Sarah Mitchell',
+      role: 'Dokter Gigi Umum — Cabang Godean',
+      wa: 'https://wa.me/6288126629017',
+      days: [
+        { day: 'Senin, Rabu, Jumat', time: '09.00 – 15.00' },
+        { day: 'Selasa, Kamis', time: '15.00 – 21.00' },
+        { day: 'Sabtu', time: '09.00 – 13.00' }
+      ]
+    },
+    james: {
+      name: 'drg. James Carter',
+      role: 'Dokter Gigi Umum — Cabang Tamantirto',
+      wa: 'https://wa.me/6289519405697',
+      days: [
+        { day: 'Senin, Selasa, Kamis', time: '13.00 – 21.00' },
+        { day: 'Rabu, Jumat', time: '09.00 – 15.00' },
+        { day: 'Sabtu', time: '09.00 – 14.00' }
+      ]
+    },
+    olivia: {
+      name: 'drg. Olivia Bennett, Sp.KGA',
+      role: 'Spesialis Gigi Anak — Cabang Godean',
+      wa: 'https://wa.me/6288126629017',
+      days: [
+        { day: 'Selasa, Kamis', time: '09.00 – 16.00' },
+        { day: 'Sabtu', time: '09.00 – 17.00' }
+      ]
+    },
+    daniel: {
+      name: 'drg. Daniel Whitfield, Sp.Ort',
+      role: 'Spesialis Ortodonti — Cabang Tamantirto',
+      wa: 'https://wa.me/6289519405697',
+      days: [
+        { day: 'Senin, Rabu', time: '14.00 – 21.00' },
+        { day: 'Jumat', time: '09.00 – 17.00' }
+      ]
+    }
+  };
+
+  function openSchedule(key) {
+    const doc = doctorSchedules[key];
+    if (!doc) return;
+    document.getElementById('modalDoctorName').textContent = doc.name;
+    document.getElementById('modalDoctorRole').textContent = doc.role;
+    const list = document.getElementById('modalScheduleList');
+    list.innerHTML = doc.days.map(d =>
+      `<div class="modal-schedule-row"><span class="day">${d.day}</span><span class="time">${d.time}</span></div>`
+    ).join('');
+    document.getElementById('modalCta').href = doc.wa;
+    document.getElementById('scheduleModal').classList.add('open');
+  }
+
+  function closeSchedule() {
+    document.getElementById('scheduleModal').classList.remove('open');
+  }
+</script>
+
+</body>
+</html>
